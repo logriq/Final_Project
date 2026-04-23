@@ -93,7 +93,6 @@ int main() {
     for (auto& p : producers) p.join();
     for (auto& w : workers) w.join();
 
-
     // Етап 3: Фінальний звіт (Reporting)
     cout << "\n===============================" << endl;
     cout << "       FINAL SYSTEM REPORT     " << endl;
